@@ -17,7 +17,7 @@
 
       <el-table-column min-width="300px" label="标题">
         <template scope="scope">
-          <span class="link-type" @click="handleUpdate(scope.row)">{{scope.row.title}}</span>
+          <span>{{scope.row.title}}</span>
         </template>
       </el-table-column>
 
@@ -35,7 +35,7 @@
 
       <el-table-column align="center" label="阅读数" width="95">
         <template scope="scope">
-          <span class="link-type" @click='handleFetchPv(scope.row.pageviews)'>{{scope.row.pageviews}}</span>
+          <span>{{scope.row.pageviews}}</span>
         </template>
       </el-table-column>
 
